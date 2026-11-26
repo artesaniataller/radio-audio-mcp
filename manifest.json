@@ -1,0 +1,65 @@
+{
+  "manifest_version": "0.3",
+  "name": "radio-audio",
+  "display_name": "Radio Audio",
+  "version": "1.0.0",
+  "description": "Herramientas de audio para producción de radio: convierte notas de voz de WhatsApp y otros audios a mp3, y baja audio de videos propios de YouTube.",
+  "long_description": "Servidor MCP pensado para productores de radio. Convierte notas de voz de WhatsApp (.opus/.ogg) y cualquier audio o video a mp3, y descarga el audio de videos propios de YouTube. Todos los mp3 quedan en la carpeta que elijas al instalar. Requiere Python 3.10+ y ffmpeg instalados en la PC.",
+  "author": {
+    "name": "Juanma Portela (shuanmaprod)",
+    "url": "https://github.com/juanmportela-debug"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/juanmportela-debug/radio-audio-mcp"
+  },
+  "homepage": "https://github.com/juanmportela-debug/radio-audio-mcp",
+  "license": "MIT",
+  "keywords": ["radio", "audio", "mp3", "whatsapp", "ffmpeg"],
+  "server": {
+    "type": "python",
+    "entry_point": "server.py",
+    "mcp_config": {
+      "command": "python",
+      "args": ["${__dirname}/server.py"],
+      "env": {
+        "RADIO_AUDIO_CARPETA": "${user_config.carpeta_salida}",
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "platform_overrides": {
+        "win32": {
+          "command": "py"
+        }
+      }
+    }
+  },
+  "tools": [
+    {
+      "name": "descargar_audio_youtube",
+      "description": "Descarga el audio de un video propio de YouTube y lo convierte a mp3."
+    },
+    {
+      "name": "convertir_audio_whatsapp",
+      "description": "Convierte una nota de voz de WhatsApp (.opus/.ogg) a mp3."
+    },
+    {
+      "name": "convertir_a_mp3",
+      "description": "Convierte cualquier archivo de audio o video a mp3."
+    }
+  ],
+  "user_config": {
+    "carpeta_salida": {
+      "type": "directory",
+      "title": "Carpeta de salida",
+      "description": "Carpeta donde se guardan los mp3 (por ejemplo, la que usa tu sistema de automatización para importar audios).",
+      "required": true,
+      "default": "${HOME}/audios_radio"
+    }
+  },
+  "compatibility": {
+    "platforms": ["win32", "darwin", "linux"],
+    "runtimes": {
+      "python": ">=3.10"
+    }
+  }
+}

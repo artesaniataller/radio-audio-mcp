@@ -1,0 +1,9 @@
+.git/
+.gitignore
+.mcpbignore
+__pycache__/
+*.pyc
+*.mcpb
+dist/
+README.md
+LICENSE
