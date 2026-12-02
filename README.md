@@ -31,7 +31,7 @@ Todos los mp3 quedan en la carpeta que elijas al instalar (por ejemplo, la que u
 
 ### 2. Descargá e instalá el paquete
 
-**[📦 Descargar radio-audio.mcpb](https://github.com/juanmportela-debug/radio-audio-mcp/releases/latest/download/radio-audio.mcpb)**
+**[📦 Descargar radio-audio.mcpb](https://github.com/artesaniataller/radio-audio-mcp/releases/latest/download/radio-audio.mcpb)**
 
 - Hacé doble clic en el archivo `.mcpb`, **o**
 - En Claude Desktop: **Settings → Extensions → Advanced settings → Install Extension…** y elegí el archivo.
@@ -51,7 +51,7 @@ Pedile a Claude, por ejemplo:
 ## 🛠️ Instalación manual (para desarrolladores)
 
 ```
-git clone https://github.com/juanmportela-debug/radio-audio-mcp.git
+git clone https://github.com/artesaniataller/radio-audio-mcp.git
 cd radio-audio-mcp
 pip install -r requirements.txt
 python server.py
@@ -103,4 +103,4 @@ Subí el `radio-audio.mcpb` como asset de un **Release** en GitHub (con ese nomb
 
 ---
 
-Hecho por [shuanmaprod](https://github.com/juanmportela-debug) · Licencia MIT
+Hecho por [artesan.ia.taller](https://github.com/artesaniataller) · Licencia MIT

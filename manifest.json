@@ -7,13 +7,13 @@
   "long_description": "Servidor MCP pensado para productores de radio. Convierte notas de voz de WhatsApp (.opus/.ogg) y cualquier audio o video a mp3, y descarga el audio de videos propios de YouTube. Todos los mp3 quedan en la carpeta que elijas al instalar. Requiere Python 3.10+ y ffmpeg instalados en la PC.",
   "author": {
     "name": "Juanma Portela (shuanmaprod)",
-    "url": "https://github.com/juanmportela-debug"
+    "url": "https://github.com/artesaniataller"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/juanmportela-debug/radio-audio-mcp"
+    "url": "https://github.com/artesaniataller/radio-audio-mcp"
   },
-  "homepage": "https://github.com/juanmportela-debug/radio-audio-mcp",
+  "homepage": "https://github.com/artesaniataller/radio-audio-mcp",
   "license": "MIT",
   "keywords": ["radio", "audio", "mp3", "whatsapp", "ffmpeg"],
   "server": {
